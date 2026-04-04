@@ -1,6 +1,10 @@
 ﻿Este es mi archivo inicial
 
+<<<<<<< HEAD
 Editando desde MI COMPUTADORA
+=======
+Editando desde github 
+>>>>>>> e08d3086de1e892eecd20d2fb430ddbf87cb0900
 
 
 Cambio realizado en github en la nube (rama main)
