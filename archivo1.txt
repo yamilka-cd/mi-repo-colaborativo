@@ -1,6 +1,6 @@
 ﻿Este es mi archivo inicial
 
-Editando desde github en la nube
+Editando desde github 
 
 
 Cambio realizado en github en la nube (rama main)
